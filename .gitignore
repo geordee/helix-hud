@@ -1,0 +1,6 @@
+.build/
+HUD.app/
+Icon.icns
+Icon.iconset/
+.DS_Store
+.swiftpm/
