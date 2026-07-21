@@ -11,10 +11,10 @@ struct HotKeySpec {
     let menuModifiers: NSEvent.ModifierFlags
 
     static let fallback = HotKeySpec(
-        keyCode: UInt32(kVK_ANSI_Grave),
-        carbonModifiers: UInt32(cmdKey),
-        keyEquivalent: "`",
-        menuModifiers: [.command]
+        keyCode: UInt32(kVK_ANSI_8),
+        carbonModifiers: UInt32(cmdKey | shiftKey),
+        keyEquivalent: "8",
+        menuModifiers: [.command, .shift]
     )
 
     /// Parses strings like "cmd+`", "cmd+shift+8", or "ctrl+alt+h".

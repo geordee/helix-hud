@@ -4,7 +4,7 @@ A tiny macOS menubar app that shows a translucent cheat-sheet overlay at the
 bottom of the screen. Built for remembering helix editor keybindings, but the
 content is entirely yours via `~/.config/hud/settings.json`.
 
-- **⌘`** (configurable via the `hotkey` setting) — toggle the HUD from
+- **⌘⇧8** (configurable via the `hotkey` setting) — toggle the HUD from
   anywhere (no Accessibility permission needed; uses the Carbon hotkey API)
 - The panel never steals focus — your editor keeps receiving keystrokes
 - **Escape**, clicking anywhere, or pressing the hotkey again dismisses it
@@ -28,7 +28,7 @@ Created with helix defaults on first launch. All fields optional:
 ```json
 {
   "title": "helix",
-  "hotkey": "cmd+`",
+  "hotkey": "cmd+shift+8",
   "columns": 3,
   "fontSize": 13,
   "maxWidthFraction": 0.72,
@@ -40,11 +40,11 @@ Created with helix defaults on first launch. All fields optional:
 }
 ```
 
-- `hotkey` — global toggle shortcut, e.g. `"cmd+`"`, `"cmd+shift+8"`,
+- `hotkey` — global toggle shortcut, e.g. `"cmd+shift+8"`, `"cmd+`"`,
   `"ctrl+alt+h"`. Modifiers: `cmd`, `shift`, `alt`/`option`, `ctrl` (at least
   one required); keys: a–z, 0–9, punctuation, `space`, `tab`, `return`,
   `f1`–`f12`. Applied at launch (restart the app after changing it);
-  falls back to ⌘` if invalid
+  falls back to ⌘⇧8 if invalid
 - `columns` — number of columns; entries fill top-to-bottom, then left-to-right
 - `maxWidthFraction` — cap on panel width as a fraction of the screen (default 72%)
 - `autoHideSeconds` — auto-dismiss after N seconds; `0` keeps it up until toggled

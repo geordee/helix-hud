@@ -11,7 +11,7 @@ struct Settings {
     var maxWidthFraction: CGFloat = 0.72
     var autoHideSeconds: Double = 0 // 0 = stay until toggled
     var title: String = "helix"
-    var hotkey: String = "cmd+`"
+    var hotkey: String = "cmd+shift+8"
     var shortcuts: [Shortcut] = []
 
     static var configDirectory: URL {
@@ -118,7 +118,7 @@ struct Settings {
         let defaultConfig = """
         {
           "title": "helix",
-          "hotkey": "cmd+`",
+          "hotkey": "cmd+shift+8",
           "columns": 3,
           "fontSize": 13,
           "maxWidthFraction": 0.72,
